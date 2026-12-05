@@ -1,0 +1,1 @@
+Invoices are stored under Settings > Billing History. Download a receipt using the PDF button next to the paid invoice.

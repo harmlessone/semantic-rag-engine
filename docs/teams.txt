@@ -1,0 +1,1 @@
+Team administrators invite teammates from Members > Invite. To remove a user, select their membership and revoke access.

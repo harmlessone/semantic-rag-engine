@@ -1,0 +1,1 @@
+Account owners can change subscription tiers in Settings > Billing. If a card payment fails, update the payment method and retry the invoice.

@@ -1,1 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
 *.db
+adapter/
+model.joblib
+report.json

@@ -13,8 +13,10 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
       - run: python persistent.py --ingest docs
-      - run: python app.py --evaluate > report.json
+      - run: python evaluate.py > report.json
       - uses: actions/upload-artifact@v4
         with:
           name: retrieval-results
           path: report.json
+      - run: docker build -t rag-check .
+      - run: pip install pip-audit && pip-audit -r requirements.txt
