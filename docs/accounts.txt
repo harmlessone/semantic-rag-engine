@@ -1,0 +1,1 @@
+To reset a forgotten password, open the account login screen and choose Reset Password. A recovery link will be sent to the registered email.
